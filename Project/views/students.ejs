@@ -1,0 +1,16 @@
+<%- include("partials/header") %>
+
+<a href="/add"> Student qo‘shish</a>
+
+<ul>
+  <% if (students.length === 0) { %>
+    <li>Hozircha talaba yo‘q</li>
+  <% } %>
+
+  <% students.forEach(s => { %>
+    <li style="color:<%= s.age < 21 ? 'red' : 'green' %>">
+      <%= s.name %> — <%= s.age %> yosh
+    </li>
+  <% }) %>
+</ul>
+

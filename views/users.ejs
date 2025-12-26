@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kurslar</title>
+</head>
+<body>
+    <table border="1" cellpadding="10">
+  <tr>
+    <th>ID</th>
+    <th>Ism</th>
+    <th>Yosh</th>
+  </tr>
+
+  <% users.forEach(user => { %>
+    <tr style="color: <%= user.age < 21 ? 'red' : 'black' %>">
+      <td><%= user.id %></td>
+      <td><%= user.name %></td>
+      <td><%= user.age %></td>
+    </tr>
+  <% }) %>
+</table>
+
+
+</body>
+</html>
